@@ -12,6 +12,7 @@ import pandas as pd
 import numpy as np
 import os
 import mzml_utils
+from mzml_utils.reporters import TMT_6PLEX
 
 DATA_BASE = '/Volumes/cos-lab-rwu60/Longping/OGlycoTM_Final_Version'
 CACHE_PATH = f'{DATA_BASE}/data_source/filter_string_cache.csv'
@@ -21,14 +22,15 @@ CELL_MZML_DIRS = {
     'Jurkat': f'{DATA_BASE}/OGlycoTM_Jurkat',
 }
 
-# TMT6plex reporter m/z values
+# TMT6plex reporter m/z from the shared table. Until 2026-12-27 this file typed its own values, and
+# 127 and 129 had the masses of 127C and 129C (6.3 mDa high); TMT6plex uses 127N and 129N.
 TMT_REPORTERS = {
-    'Intensity.Tuni_1': 126.127726,
-    'Intensity.Tuni_2': 127.131081,
-    'Intensity.Tuni_3': 128.134436,
-    'Intensity.Ctrl_4': 129.137790,
-    'Intensity.Ctrl_5': 130.141145,
-    'Intensity.Ctrl_6': 131.138180,
+    'Intensity.Tuni_1': TMT_6PLEX['126'],
+    'Intensity.Tuni_2': TMT_6PLEX['127'],
+    'Intensity.Tuni_3': TMT_6PLEX['128'],
+    'Intensity.Ctrl_4': TMT_6PLEX['129'],
+    'Intensity.Ctrl_5': TMT_6PLEX['130'],
+    'Intensity.Ctrl_6': TMT_6PLEX['131'],
 }
 TMT_TOL_DA = 0.01  # 10 mDa tolerance for reporter extraction
 
