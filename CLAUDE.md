@@ -82,8 +82,8 @@ references to the project root. Do not move or rename it.
 
 | Where | Holds | Size |
 |---|---|---|
-| `/Volumes/cos-lab-rwu60/Longping/OGlycoTM_Final_Version/` | everything; `.raw` + calibrated `.mzML` live here only | ~161 GB |
-| `/Volumes/Expansion/Longping/OGlycoTM/` | curated working copy: `data_source/`, `Figures/`, `Manuscript_Archive/`, repo snapshot | ~10 GB |
+| `/Volumes/cos-lab-rwu60/Longping/OGlycoTM_Final_Version/` | everything, including `.raw` + calibrated `.mzML` | ~161 GB |
+| `/Volumes/Expansion/Longping/OGlycoTM/` | full two-way mirror of the share since 2026-12-30 (raw and mzML included); the sync policy marks one private folder Expansion-only | ~165 GB |
 | this repo | code only | ~69 MB |
 
 
